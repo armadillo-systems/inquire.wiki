@@ -12,4 +12,4 @@ In 2015 the Bodleian Library launched the first public version of iNQUIRE as [Di
 
 In late 2015, having tracked it's progress and adoption for some years, we started development of a IIIF-compliant version of iNQUIRE, using the Presentation and Image APIs. This not only allows for extremely rapid deployment of a discovery and research interface on top of a digital repository, but also facilitates effective cross-collection search.
 
-iNQUIRE was released as open source under the MIT license in May 2016.
+iNQUIRE was released as open source under the [MIT License](https://github.com/armadillo-systems/inquire/blob/master/LICENSE.md) in May 2016.
